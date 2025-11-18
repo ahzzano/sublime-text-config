@@ -1,0 +1,34 @@
+{
+	"bootstrapped": true,
+	"in_process_packages":
+	[
+	],
+	"installed_packages":
+	[
+		"0x0",
+		"Catppuccin color schemes",
+		"Color Scheme - Dracula Neue",
+		"Dracula Color Scheme",
+		"Emmet",
+		"GDScript (Godot Engine)",
+		"GitSavvy",
+		"gruvbox",
+		"Gruvbox Material Theme",
+		"LSP",
+		"LSP-angular",
+		"LSP-biome",
+		"LSP-clangd",
+		"LSP-file-watcher-chokidar",
+		"LSP-gopls",
+		"LSP-json",
+		"LSP-OmniSharp",
+		"LSP-pyright",
+		"LSP-rust-analyzer",
+		"LSP-svelte",
+		"LSP-tailwindcss",
+		"LSP-typescript",
+		"Package Control",
+		"Rust Enhanced",
+		"Terminus",
+	],
+}
