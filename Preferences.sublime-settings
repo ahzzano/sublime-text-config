@@ -3,7 +3,7 @@
 		"Rust",
 		"Vintage",
 	],
-	"color_scheme": "Catppuccin Frappe.sublime-color-scheme",
+	"color_scheme": "Catppuccin Macchiato.sublime-color-scheme",
 	"index_files": true,
 	"theme": "Adaptive.sublime-theme",
 	"vintage_start_in_command_mode": true,
@@ -11,10 +11,12 @@
 	"font_options": [
 		"no_italic"
 	],
-	"line_padding_top": 2,
-	"line_padding_bottom": 2,
+	"line_padding_top": 1,
+	"line_padding_bottom": 1,
 	"highlight_line": true,
 	"sidebar_on_right": true,
 	"tab_size": 4,
 	"font_size": 12,
+	"caret_style": "phase",
+	"word_wrap": false,
 }
